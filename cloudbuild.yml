@@ -1,0 +1,6 @@
+steps:
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['build', '-t', 'gcr.io/$PROJECT_ID/examen-objects:$COMMIT_SHA', '.']
+    dir: 'dockerfile' # Cambia esto por la subcarpeta donde esté tu Dockerfile, si aplica.
+options:
+  logging: CLOUD_LOGGING_ONLY
